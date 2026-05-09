@@ -1,0 +1,11 @@
+playwright
+pandas
+python-dotenv
+gspread
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+beautifulsoup4
+lxml
+requests
+apify-client

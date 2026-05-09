@@ -1,0 +1,8 @@
+playwright
+beautifulsoup4
+pandas
+python-dotenv
+gspread
+google-auth
+requests
+lxml
